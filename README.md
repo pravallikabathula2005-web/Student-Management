@@ -1,4 +1,4 @@
-# CampusDesk
+# Student Management System
 
 A student management dashboard for colleges: add, edit, search and delete student records, manage courses, and see class sizes at a glance.
 
