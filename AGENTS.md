@@ -52,3 +52,5 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+# Project rules
+- CampusDesk app lives in src/campusdesk/ (ported JSX from the user zip) and renders client-only on /: it reads localStorage on first render.
